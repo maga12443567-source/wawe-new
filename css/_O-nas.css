@@ -1,0 +1,41 @@
+.header-main__2 {
+    height: 966px;
+    background-color: #ffffff;
+}
+.header-Onas {
+    padding: 166px 126px 0px 177px;
+    display: flex;
+}
+.header-Onas h1 {
+    padding: 0px 0px 22px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 48px;
+    color: #01353E;
+}
+.header-Onas p {
+    padding: 3px 0px 0px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 72px;
+    color: #00B2A0;
+}
+.text-columns {
+    font-weight: 300;
+    font-size: 14px;
+    margin: 64px 131px 243px 32px;
+    column-gap: 120px;
+    display: flex;
+    height: 422px;
+}
+.h2 {
+    padding: 18px 0px 79px;
+}
+.c {
+    width: 480px;
+    padding: 0px 0px 30px;
+}

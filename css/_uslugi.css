@@ -1,0 +1,70 @@
+.header-main__3 {
+    height: 1245px;
+    background-color: #f8f8f8;
+}
+.paketi {
+    padding: 200px 416px 0px 408px;
+    display: flex;
+}
+.paketi p {
+    padding: 3px 0px 0px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 72px;
+    color: #00B2A0;
+}
+.paketi h1 {
+    padding: 0px 0px 29px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 48px;
+    color: #01353E;
+}
+.u{
+    padding: 0px 0px 20px;
+}
+.uma {
+    padding: 0px 0px 137px
+}
+.umamusume {
+    padding: 0px 0px 61px;
+}
+.uslugi-colomns {
+    padding: 183px 21px 0px;
+    display: flex;
+    gap: 60px;
+}
+.uslugi-colomn {
+    width: 360px;
+    height: 577px;
+    background-color: #ffffff;
+}
+.uslugi-colomn__text1 {
+    padding: 147px 42px 45px 43px;
+}
+.uslugi-colomn__text2 {
+    padding: 147px 31px 45px;
+}
+.uslugi-colomn__text3 {
+    padding: 147px 31px 45px;
+}
+.cost {
+    display: flex;
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #01353E; 
+    padding: 0px 99px 0px 110px;
+}
+.cost h1 {
+    font-size: 36px;
+    font-weight: 400;
+}
+.cost p {
+    padding: 10px 5px 8px;
+    font-size: 18px;
+}

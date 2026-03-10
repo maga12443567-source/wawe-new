@@ -1,0 +1,27 @@
+.header-main__1 {
+    height: 1113px;
+    background-image: url("/images/Background.png");
+    background-repeat: no-repeat;
+    background-size: 1920px 1113px;
+    background-position: top center;
+}
+.container {
+    width: 1242px;
+    margin: 0 auto;
+}
+.desktop-nav {
+    width: 955px;
+    display: flex;
+    padding: 67px 0px 0px 20px;
+}
+.desktop-nav__list {
+    margin: 0 auto;
+    width: 710px;
+    padding: 18px 0px;
+    display: flex;
+    gap: 45px;  
+    color: #ffffff;
+}
+.desktop-nav__logo {
+    margin: 0px 185px 0px 0px;
+}

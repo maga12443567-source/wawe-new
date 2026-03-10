@@ -1,0 +1,17 @@
+.theme_btn{
+    background-color: rgb(162, 162, 162);
+}
+.theme_btn_call{
+    background-color: rgb(186, 186, 186);
+}
+.theme{
+    margin-left: 800px;
+    padding: 10px;
+    background-color: #454F5B;
+    color: white;
+    border-width: 3px;
+    border-color: white;
+}
+.btn{
+    margin-top: -1200px;
+}

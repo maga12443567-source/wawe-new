@@ -1,0 +1,22 @@
+.promo-text {
+    margin: 0 auto;
+    padding: 211px 0px 476px 0px ;
+}
+.promo-text h1 {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 200px;
+    padding: 0px 294px;
+    color: #0D302C;
+}
+.promo-text p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    padding: 0px 387px;
+    color: #000000;
+}
